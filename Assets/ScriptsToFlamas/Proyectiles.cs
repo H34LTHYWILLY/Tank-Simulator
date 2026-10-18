@@ -23,7 +23,7 @@ public class Proyectiles : MonoBehaviour
 
     private void OnCollisionEnter2D(Collision2D collision)
     {
-        IVida objetoConVida = collision.gameObject.GetComponent<IVida>();
+        IVida objetoConVida = collision.gameObject.GetComponentInParent<IVida>();
         if (objetoConVida != null)
         {
             objetoConVida.QuitarVida(daño);
