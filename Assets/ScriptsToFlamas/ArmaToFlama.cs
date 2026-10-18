@@ -1,13 +1,12 @@
-using System.Collections;
-using System.Collections.Generic;
 using UnityEngine;
 
 public class ArmaToFlama : MonoBehaviour
 {
-    [SerializeField] GameObject proyectil;
-    [SerializeField] GameObject mirilla;
-    [SerializeField] float frecuenciaDeDisparo = 30;
-    float tiempoDeEspera;
+    [SerializeField] private GameObject mirilla;
+    private GameObject proyectil;
+    private float frecuenciaDeDisparo;
+
+    private float tiempoDeEspera;
 
     public void Disparar()
     {
@@ -55,6 +54,19 @@ public class ArmaToFlama : MonoBehaviour
 
         // Incrementar la vida de nuestro tanque.
         // Y activar las colisiones del arma y su vida.
+    }
+
+    public static GameObject Spawnear(TipoDeArma tipoDeArma, Vector3 position, Quaternion rotation)
+    {
+        // Spawnear
+        GameObject arma = Instantiate(tipoDeArma.arma, position, Quaternion.identity);
+
+        // Copiamos la información del TipoDeArma -> ArmaToFlama
+        ArmaToFlama armaFlama = arma.GetComponent<ArmaToFlama>();
+        armaFlama.frecuenciaDeDisparo = tipoDeArma.frecuenciaDeDisparo;
+        armaFlama.proyectil = tipoDeArma.balas;
+
+        return arma;
     }
 
     // Funcion de collision. => Quitar vida del arma y del tanque.

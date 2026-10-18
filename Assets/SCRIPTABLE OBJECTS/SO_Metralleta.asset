@@ -10,7 +10,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: e6cb5cf918ecccd42bd42230bc3bcdcf, type: 3}
-  m_Name: Metralleta
+  m_Name: SO_Metralleta
   m_EditorClassIdentifier: 
   arma: {fileID: 3005034040429010734, guid: 616d87f4720f9794bbc3f78ce7fa573c, type: 3}
   balas: {fileID: 5496671442854425215, guid: 5e1fe4e6b6747c74ea5ecf7a06026623, type: 3}

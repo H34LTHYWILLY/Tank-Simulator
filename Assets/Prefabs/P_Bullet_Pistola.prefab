@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: 173653075488736818}
   - component: {fileID: 4500956186711468120}
   m_Layer: 6
-  m_Name: Bullet
+  m_Name: P_Bullet_Pistola
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

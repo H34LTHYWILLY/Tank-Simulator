@@ -4,8 +4,9 @@ using UnityEngine;
 
 public class ObjectSpawner : MonoBehaviour
 {
-    public GameObject metralleta;
-    public GameObject pistola;
+    // Array / List (Serializados) : De Tipos de Armas
+    public List<TipoDeArma> armas = new List<TipoDeArma>();
+
     public GameObject tank;
 
     public float tiempoEntreSpawns = 5;
@@ -15,14 +16,23 @@ public class ObjectSpawner : MonoBehaviour
     {
         if (tiempoDesdeElSpawn >= tiempoEntreSpawns)
         {
-            Vector3 posicionDeCreacion = (Vector3)Random.insideUnitCircle + tank.transform.position;
-            Instantiate(metralleta, posicionDeCreacion, Quaternion.identity);
+            SpawnearArmaAleatoria();
             tiempoDesdeElSpawn = 0;
         }
         else
         {
             tiempoDesdeElSpawn += Time.deltaTime;
         }
-        
+    }
+
+    private void SpawnearArmaAleatoria()
+    {
+        // Seleccione un tipo de arma aleatoria de nuestra lista
+        int numeroMaximo = armas.Count;
+        int randomNumber = Random.Range(0, numeroMaximo);
+        TipoDeArma tipoDeArmaGuardada = armas[randomNumber];
+
+        Vector3 posicionDeCreacion = (Vector3)Random.insideUnitCircle + tank.transform.position;
+        ArmaToFlama.Spawnear(tipoDeArmaGuardada, posicionDeCreacion, Quaternion.identity);
     }
 }

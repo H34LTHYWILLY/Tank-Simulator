@@ -10,8 +10,8 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: e6cb5cf918ecccd42bd42230bc3bcdcf, type: 3}
-  m_Name: Pistola
+  m_Name: SO_Pistola
   m_EditorClassIdentifier: 
   arma: {fileID: 3005034040429010734, guid: 7758aca804467e64f879c701135558b5, type: 3}
-  balas: {fileID: 5496671442854425215, guid: 5e1fe4e6b6747c74ea5ecf7a06026623, type: 3}
-  frecuenciaDeDisparo: 5
+  balas: {fileID: 5496671442854425215, guid: fbc63b6aec6176b4389fe64a3811c01c, type: 3}
+  frecuenciaDeDisparo: 1
