@@ -58,8 +58,5 @@ public class TankPlayer : MonoBehaviour
        {
             myReference.Disparar();
        }
-
-
-
     }
 }

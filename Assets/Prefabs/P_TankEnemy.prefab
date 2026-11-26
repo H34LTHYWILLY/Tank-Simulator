@@ -257,6 +257,7 @@ GameObject:
   - component: {fileID: -2576468827631748498}
   - component: {fileID: 7953576717357362386}
   - component: {fileID: 6071867443856275897}
+  - component: {fileID: 5202353844229668398}
   m_Layer: 0
   m_Name: P_TankEnemy
   m_TagString: Untagged
@@ -323,6 +324,18 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   contenedorDeSlotsDeArmas: {fileID: 5215848983737258368}
   alotFlamingWeapons: []
+--- !u!114 &5202353844229668398
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7544990896910244525}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: df7db5ba6089401469ead9c5e4f2c4c3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &8145882662489423682
 GameObject:
   m_ObjectHideFlags: 0
@@ -399,7 +412,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
-  m_Color: {r: 0.1350221, g: 0.29559743, b: 0.019520544, a: 1}
+  m_Color: {r: 0.42255926, g: 0, b: 0.4566037, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
